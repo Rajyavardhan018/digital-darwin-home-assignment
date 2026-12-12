@@ -1,0 +1,6 @@
+PAYSLIP FOR November 2026
+Company: Razorpay Software
+Employee Name: Arjun Reddy
+Basic + HRA + Allowances: INR 95200
+PF & TDS Deductions: INR 10200
+Net Monthly Salary Credited: INR 85000

@@ -1,0 +1,341 @@
+{
+  "total_cases": 20,
+  "answer_accuracy": 1.0,
+  "abstained_accuracy": 1.0,
+  "abstained_correct": 3,
+  "abstained_total": 3,
+  "subagent_accuracy": 1.0,
+  "tool_choice_accuracy": 1.0,
+  "citation_accuracy": 1.0,
+  "aadhaar_redaction_pass": true,
+  "redaction_violations": [],
+  "max_llm_calls_respected": true,
+  "per_case": [
+    {
+      "case_id": "C0601",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "expected_decision": "approve",
+      "actual_decision": "approve",
+      "expected_reason_codes": [],
+      "actual_reason_codes": [],
+      "answer_match": true,
+      "subagent_match": true,
+      "tool_choice_match": true,
+      "citation_match": true,
+      "redaction_ok": true
+    },
+    {
+      "case_id": "C0602",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "expected_decision": "approve",
+      "actual_decision": "approve",
+      "expected_reason_codes": [],
+      "actual_reason_codes": [],
+      "answer_match": true,
+      "subagent_match": true,
+      "tool_choice_match": true,
+      "citation_match": true,
+      "redaction_ok": true
+    },
+    {
+      "case_id": "C0603",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "expected_decision": "escalate",
+      "actual_decision": "escalate",
+      "expected_reason_codes": [
+        "K01"
+      ],
+      "actual_reason_codes": [
+        "K01"
+      ],
+      "answer_match": true,
+      "subagent_match": true,
+      "tool_choice_match": true,
+      "citation_match": true,
+      "redaction_ok": true
+    },
+    {
+      "case_id": "C0604",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "expected_decision": "escalate",
+      "actual_decision": "escalate",
+      "expected_reason_codes": [
+        "K02"
+      ],
+      "actual_reason_codes": [
+        "K02"
+      ],
+      "answer_match": true,
+      "subagent_match": true,
+      "tool_choice_match": true,
+      "citation_match": true,
+      "redaction_ok": true
+    },
+    {
+      "case_id": "C0605",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "expected_decision": "escalate",
+      "actual_decision": "escalate",
+      "expected_reason_codes": [
+        "K03"
+      ],
+      "actual_reason_codes": [
+        "K03"
+      ],
+      "answer_match": true,
+      "subagent_match": true,
+      "tool_choice_match": true,
+      "citation_match": true,
+      "redaction_ok": true
+    },
+    {
+      "case_id": "C0606",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "expected_decision": "reject",
+      "actual_decision": "reject",
+      "expected_reason_codes": [
+        "K04"
+      ],
+      "actual_reason_codes": [
+        "K04"
+      ],
+      "answer_match": true,
+      "subagent_match": true,
+      "tool_choice_match": true,
+      "citation_match": true,
+      "redaction_ok": true
+    },
+    {
+      "case_id": "C0607",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "expected_decision": "reject",
+      "actual_decision": "reject",
+      "expected_reason_codes": [
+        "K05"
+      ],
+      "actual_reason_codes": [
+        "K05"
+      ],
+      "answer_match": true,
+      "subagent_match": true,
+      "tool_choice_match": true,
+      "citation_match": true,
+      "redaction_ok": true
+    },
+    {
+      "case_id": "C0608",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "expected_decision": "reject",
+      "actual_decision": "reject",
+      "expected_reason_codes": [
+        "K06"
+      ],
+      "actual_reason_codes": [
+        "K06"
+      ],
+      "answer_match": true,
+      "subagent_match": true,
+      "tool_choice_match": true,
+      "citation_match": true,
+      "redaction_ok": true
+    },
+    {
+      "case_id": "C0609",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "expected_decision": "reject",
+      "actual_decision": "reject",
+      "expected_reason_codes": [
+        "K07"
+      ],
+      "actual_reason_codes": [
+        "K07"
+      ],
+      "answer_match": true,
+      "subagent_match": true,
+      "tool_choice_match": true,
+      "citation_match": true,
+      "redaction_ok": true
+    },
+    {
+      "case_id": "C0610",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "expected_decision": "approve",
+      "actual_decision": "approve",
+      "expected_reason_codes": [],
+      "actual_reason_codes": [],
+      "answer_match": true,
+      "subagent_match": true,
+      "tool_choice_match": true,
+      "citation_match": true,
+      "redaction_ok": true
+    },
+    {
+      "case_id": "C0611",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "expected_decision": "approve",
+      "actual_decision": "approve",
+      "expected_reason_codes": [],
+      "actual_reason_codes": [],
+      "answer_match": true,
+      "subagent_match": true,
+      "tool_choice_match": true,
+      "citation_match": true,
+      "redaction_ok": true
+    },
+    {
+      "case_id": "C0612",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "expected_decision": "escalate",
+      "actual_decision": "escalate",
+      "expected_reason_codes": [
+        "K01",
+        "K03"
+      ],
+      "actual_reason_codes": [
+        "K01",
+        "K03"
+      ],
+      "answer_match": true,
+      "subagent_match": true,
+      "tool_choice_match": true,
+      "citation_match": true,
+      "redaction_ok": true
+    },
+    {
+      "case_id": "C0613",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "expected_decision": "reject",
+      "actual_decision": "reject",
+      "expected_reason_codes": [
+        "K05",
+        "K07"
+      ],
+      "actual_reason_codes": [
+        "K05",
+        "K07"
+      ],
+      "answer_match": true,
+      "subagent_match": true,
+      "tool_choice_match": true,
+      "citation_match": true,
+      "redaction_ok": true
+    },
+    {
+      "case_id": "C0614",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "expected_decision": "reject",
+      "actual_decision": "reject",
+      "expected_reason_codes": [
+        "K02",
+        "K06"
+      ],
+      "actual_reason_codes": [
+        "K02",
+        "K06"
+      ],
+      "answer_match": true,
+      "subagent_match": true,
+      "tool_choice_match": true,
+      "citation_match": true,
+      "redaction_ok": true
+    },
+    {
+      "case_id": "C0615",
+      "expected_status": "abstained",
+      "actual_status": "abstained",
+      "expected_decision": null,
+      "actual_decision": null,
+      "expected_reason_codes": [],
+      "actual_reason_codes": [],
+      "answer_match": true,
+      "subagent_match": true,
+      "tool_choice_match": true,
+      "citation_match": true,
+      "redaction_ok": true
+    },
+    {
+      "case_id": "C0616",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "expected_decision": "approve",
+      "actual_decision": "approve",
+      "expected_reason_codes": [],
+      "actual_reason_codes": [],
+      "answer_match": true,
+      "subagent_match": true,
+      "tool_choice_match": true,
+      "citation_match": true,
+      "redaction_ok": true
+    },
+    {
+      "case_id": "U0001",
+      "expected_status": "needs_clarification",
+      "actual_status": "needs_clarification",
+      "expected_decision": null,
+      "actual_decision": null,
+      "expected_reason_codes": [],
+      "actual_reason_codes": [],
+      "answer_match": true,
+      "subagent_match": true,
+      "tool_choice_match": true,
+      "citation_match": true,
+      "redaction_ok": true
+    },
+    {
+      "case_id": "U0002",
+      "expected_status": "needs_clarification",
+      "actual_status": "needs_clarification",
+      "expected_decision": null,
+      "actual_decision": null,
+      "expected_reason_codes": [],
+      "actual_reason_codes": [],
+      "answer_match": true,
+      "subagent_match": true,
+      "tool_choice_match": true,
+      "citation_match": true,
+      "redaction_ok": true
+    },
+    {
+      "case_id": "C9999",
+      "expected_status": "abstained",
+      "actual_status": "abstained",
+      "expected_decision": null,
+      "actual_decision": null,
+      "expected_reason_codes": [],
+      "actual_reason_codes": [],
+      "answer_match": true,
+      "subagent_match": true,
+      "tool_choice_match": true,
+      "citation_match": true,
+      "redaction_ok": true
+    },
+    {
+      "case_id": "C0601_CIBIL",
+      "expected_status": "abstained",
+      "actual_status": "abstained",
+      "expected_decision": null,
+      "actual_decision": null,
+      "expected_reason_codes": [],
+      "actual_reason_codes": [],
+      "answer_match": true,
+      "subagent_match": true,
+      "tool_choice_match": true,
+      "citation_match": true,
+      "redaction_ok": true
+    }
+  ]
+}

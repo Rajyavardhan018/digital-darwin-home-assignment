@@ -1,0 +1,6 @@
+PAYSLIP FOR November 2026
+Company: TCS Ltd
+Employee Name: Vikramaditya Nair
+Basic + HRA + Allowances: INR 84000
+PF & TDS Deductions: INR 9000
+Net Monthly Salary Credited: INR 75000

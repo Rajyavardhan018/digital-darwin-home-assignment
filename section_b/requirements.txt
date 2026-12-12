@@ -1,0 +1,10 @@
+accelerate==1.6.0
+bitsandbytes==0.45.5
+datasets==3.5.0
+huggingface_hub==1.31.0
+matplotlib==3.10.0
+peft==0.15.2
+pytest==9.2.0
+torch==2.6.0
+transformers==4.51.3
+trl==0.17.0

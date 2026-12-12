@@ -1,0 +1,6 @@
+PAYSLIP FOR November 2026
+Company: Tech Mahindra
+Employee Name: Deepak Joshi
+Basic + HRA + Allowances: INR 67200
+PF & TDS Deductions: INR 7200
+Net Monthly Salary Credited: INR 60000

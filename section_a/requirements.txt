@@ -1,0 +1,10 @@
+anyio==4.16.0
+httpx==0.28.1
+httpx2==2.18.1
+mcp==2.3.0
+mcp-types==2.3.0
+openai==3.66.0
+pydantic==2.13.1
+pydantic-core==2.46.1
+pytest==9.2.0
+python-dotenv==1.2.2
