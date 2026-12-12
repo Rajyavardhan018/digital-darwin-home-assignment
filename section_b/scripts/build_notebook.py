@@ -77,7 +77,7 @@ cells = [
         "from huggingface_hub import HfApi, login\n"
         "# Paste your Hugging Face write token when prompted\n"
         "login()\n"
-        "HF_REPO_ID = 'YOUR_HF_USERNAME/qwen3-0.6b-jobpost-lora'\n"
+        "HF_REPO_ID = 'Rajyavardhan-18/qwen3-0.6b-jobpost-lora'\n"
         "api = HfApi()\n"
         "api.create_repo(repo_id=HF_REPO_ID, exist_ok=True)\n"
         "api.upload_folder(\n"
@@ -89,7 +89,7 @@ cells = [
     ),
     _code(
         "# Verify inference directly from Hugging Face Hub repo\n"
-        "# !python predict.py --model-dir YOUR_HF_USERNAME/qwen3-0.6b-jobpost-lora --input data/test.jsonl --output outputs/hf_preds.jsonl --batch-size 16\n"
+        "# !python predict.py --model-dir Rajyavardhan-18/qwen3-0.6b-jobpost-lora --input data/test.jsonl --output outputs/hf_preds.jsonl --batch-size 16\n"
         "# !python eval_preds.py --gold data/test.jsonl --preds outputs/hf_preds.jsonl"
     ),
 ]
